@@ -183,7 +183,6 @@ Here's the repository url: https://github.com/vividdev/light-resolver-dev-932
         ]
     }
 
-
 #### Extra task
 You can ignore this use case if you want.
 Validate input for cases where lights have been placed in invalid positions. In this case, assume that input contains shelf height information also so data model can support cases such as this: 
