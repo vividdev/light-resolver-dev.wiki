@@ -4,7 +4,7 @@
 
 ## Overview
 
-The furniture product is modular bookcase consisting of sections. Section always starts from floor. Each section is divided vertically in subsections separated by a shelf. So in practice, a section is one column of shelves and has bookcase (intermediate/outer wall on either side.
+The furniture product is modular bookcase consisting of sections. Section always starts from floor. Each section is divided vertically in subsections separated by a shelf. So in practice, a section is one column of shelves and has bookcase walls (intermediate/outer) on either side.
 
 Composition can have different height based on number of shelves, shelves are always positioned in fixed height so that shelves in adjacent sections have matching distance from floor.
 
@@ -20,6 +20,7 @@ Add some lights
 
 Some or all of the bookcase shelves can be replaced with shelves containing built-in lights. There are multiple rules how these light shelves can be placed within the configuration:
 
+- 30cm wide shelf doesn't have a light version
 - Any shelf can be replaced with light shelf  if max wattage is not exceeded
 - Power is provided from each outer bookcase wall, each wall will provide 100W
 - Use power from second outer wall only if total consumption exceeds 100W
@@ -78,12 +79,6 @@ Use ASP.NET and C# for implementation. Doesn't matter which ASP.NET version, can
 
 Use github to commit changes. Pay attention to commit quality, both contents and description.
 Here's the repository url: https://github.com/vividdev/light-resolver-dev-932
-
-#### Extra task
-You can ignore this use case if you want.
-Validate input for cases where lights have been placed in invalid positions. In this case, assume that input contains shelf height information also so data model can support cases such as this: 
-
-![Pasted image 20221124143148](https://user-images.githubusercontent.com/48008467/203786442-4c3dc161-47d2-4fc1-9744-19503a29fa9b.png)
 
 ##### Example of input json
 
@@ -187,3 +182,10 @@ Validate input for cases where lights have been placed in invalid positions. In 
             }
         ]
     }
+
+
+#### Extra task
+You can ignore this use case if you want.
+Validate input for cases where lights have been placed in invalid positions. In this case, assume that input contains shelf height information also so data model can support cases such as this: 
+
+![Pasted image 20221124143148](https://user-images.githubusercontent.com/48008467/203786442-4c3dc161-47d2-4fc1-9744-19503a29fa9b.png)
