@@ -1,1 +1,1 @@
-Welcome to the light-resolver-dev-932 wiki!
+Welcome to the light-resolver-dev wiki!
