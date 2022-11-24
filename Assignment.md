@@ -74,6 +74,8 @@ Create a resolver that takes input of **bookcase furniture configuration in json
 
 Prove resolver functionality via few unit tests comparing output json to expected result.
 
+Use ASP.NET and C# for implementation. Doesn't matter which ASP.NET version, can be latest, FrameWork 4.8 or anything between. Any version of C# is also ok.
+
 Use github to commit changes. Pay attention to commit quality, both contents and description.
 Here's the repository url: https://github.com/vividdev/light-resolver-dev-932
 
