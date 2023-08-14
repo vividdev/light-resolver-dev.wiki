@@ -77,8 +77,9 @@ Prove resolver functionality via few unit tests comparing output json to expecte
 
 Use ASP.NET and C# for implementation. Doesn't matter which ASP.NET version, can be latest, FrameWork 4.8 or anything between. Any version of C# is also ok.
 
-Use github to commit changes. Pay attention to commit quality, both contents and description.
-Here's the repository url: https://github.com/vividdev/light-resolver-dev-932
+This project uses a template repository. Here's instructions how to create a repository from a temple.
+https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
+Before creating your commits, pay attention to commit quality, both contents and description.
 
 ##### Example of input json
 
