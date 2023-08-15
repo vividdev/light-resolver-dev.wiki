@@ -42,19 +42,22 @@ Link to the saved configuration above: https://mdf-weu.azurewebsites.net/VividWe
 - E: Standard shelf with no electrical components
 	- default shelf if not replaced by shelf with electrical components
 - A1: Left electrified outer wall (intermediate section walls don't have electrified versions)
+	- contains electrical plug to connect to wall socket.
 - A2: Right electrified outer wall (intermediate section walls don't have electrified versions)
--  G1: Left end shelf with  connector and light
+	- contains electrical plug to connect to wall socket.
+-  G1: Left end shelf with  connector and light (electrified shelf)
 	- can be inserted only next to left outer wall
-- G2: Right end shelf with connector and light
+- G2: Right end shelf with connector and light (electrified shelf)
 	- can be inserted only next to right outer wall
-- F1: Left end shelf with connector
+- F1: Left end shelf with connector (electrified shelf)
 	- no light, can be inserted only next to left outer wall
-- F2: Right end shelf with connector
+- F2: Right end shelf with connector (electrified shelf)
 	- no light, can be inserted only next to right outer wall
-- H:  Intermediate shelf with light
-	- must have adjacent shelves on both sides
-- E+I: Intermediate shelf with electrical connection from left to right
-	- no light, must have adjacent shelves on both sides
+- H:  Intermediate shelf with light (electrified shelf)
+	- must have adjacent electrified shelf at least on one side.
+	- cannot be used to connect electrical circuit to outer walls.
+- E+I: Intermediate shelf with electrical connection from left to right (electrified shelf)
+	- no light, must have adjacent electrified shelf at least on one side.
 
 ##### Power consumption
 - 60cm shelf with light: 6,5W
